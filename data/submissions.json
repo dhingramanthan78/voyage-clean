@@ -1,0 +1,1465 @@
+[
+  {
+    "id": "659c81a6-2aaf-44db-83a0-689e1fc60679",
+    "type": "contact",
+    "name": "Test",
+    "email": "test@example.com",
+    "phone": "123",
+    "subject": "Hi",
+    "message": "Hello",
+    "createdAt": "2026-03-06T18:05:25.815Z"
+  },
+  {
+    "id": "070010e6-c8b2-4cd2-8607-32ccc5bb7e6c",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "dhingramanthan78@gmail.com",
+    "phone": "6284117275",
+    "age": 25,
+    "serviceType": "student",
+    "preferredDate": "2026-03-08",
+    "preferredTime": "15:00",
+    "message": "tell me every thing about this to me",
+    "createdAt": "2026-03-07T17:09:50.050Z"
+  },
+  {
+    "id": "7a0443b3-fb4a-45ee-9a4d-01808b247564",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "dhingramanthan78@gmail.com",
+    "phone": "6284117275",
+    "age": 25,
+    "serviceType": "student",
+    "preferredDate": "2026-03-08",
+    "preferredTime": "15:00",
+    "message": "tell me",
+    "createdAt": "2026-03-07T17:11:02.865Z"
+  },
+  {
+    "id": "5aba8d8e-b8c0-4792-bb9e-78b83ac5a5a1",
+    "type": "visaApplication",
+    "country": "United States of America – The Land of Limitless Opportunities",
+    "applicantName": "Manthan Dhingra",
+    "applicantEmail": "dhingramanthan78@gmail.com",
+    "applicantPhone": "6284117275",
+    "visaType": "student",
+    "message": "tell me every thing of the website",
+    "createdAt": "2026-03-07T18:47:37.445Z"
+  },
+  {
+    "id": "666a369a-a850-4c45-b263-96ffa550d72c",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "dhingramanthan9@gmail.com",
+    "phone": "6284117275",
+    "age": 25,
+    "serviceType": "student",
+    "preferredDate": "2026-03-09",
+    "preferredTime": "14:00",
+    "message": "uibucvk;lk;bnhj c",
+    "createdAt": "2026-03-09T04:41:25.219Z"
+  },
+  {
+    "id": "def32a6c-25d4-477f-b896-156f6857c83c",
+    "type": "visaApplication",
+    "country": "Brazil – A Land of Diversity and Growth",
+    "applicantName": "Manthan Dhingra",
+    "applicantEmail": "dhingramanthan9@gmail.com",
+    "applicantPhone": "6284117275",
+    "visaType": "business",
+    "message": "hew4ze7xtcfyvgulkm;yvgtunjomk",
+    "createdAt": "2026-03-09T08:06:26.105Z"
+  },
+  {
+    "id": "3e5732c7-3b9a-46e7-9d2d-7c9533e58e36",
+    "type": "visaApplication",
+    "country": "United States of America – The Land of Limitless Opportunities",
+    "applicantName": "Manthan Dhingra",
+    "applicantEmail": "dhingramanthan@gmail.com",
+    "applicantPhone": "6284117275",
+    "visaType": "student",
+    "message": "Test",
+    "createdAt": "2026-04-26T19:31:25.107Z"
+  },
+  {
+    "id": "9c7ea3fb-8db0-41bf-8bc0-1ae51c2752ee",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "dhingramanthan@gmail.com",
+    "phone": "6284117275",
+    "age": 19,
+    "serviceType": "student",
+    "preferredDate": "2026-05-27",
+    "preferredTime": "12:00",
+    "message": "test",
+    "createdAt": "2026-04-26T19:32:32.327Z"
+  },
+  {
+    "id": "570ae9f9-cc85-485e-b31c-adbf11df058b",
+    "type": "visaApplication",
+    "country": "United Kingdom – Tradition Meets Opportunity",
+    "applicantName": "Manthan Dhingra",
+    "applicantEmail": "dhingramanthan@gmail.com",
+    "applicantPhone": "6284117275",
+    "visaType": "student",
+    "message": "twst",
+    "createdAt": "2026-04-26T19:37:30.898Z"
+  },
+  {
+    "id": "d1696f0e-c65f-446b-a668-087da89ca7f1",
+    "type": "visaApplication",
+    "country": "Brazil – A Land of Diversity and Growth",
+    "applicantName": "Manthan Dhingra",
+    "applicantEmail": "dhingramanthan@gmail.com",
+    "applicantPhone": "6284117275",
+    "visaType": "work",
+    "message": "ytguhjimkl,",
+    "createdAt": "2026-04-26T19:39:53.341Z"
+  },
+  {
+    "id": "15135381-e8f9-4265-89e1-94793475ccd6",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "dhingramanthan@gmail.com",
+    "phone": "8546957521",
+    "age": 18,
+    "serviceType": "work",
+    "preferredDate": "2026-04-28",
+    "preferredTime": "14:00",
+    "message": "gvbhjnmkl,",
+    "createdAt": "2026-04-26T19:40:47.578Z"
+  },
+  {
+    "id": "f049ebff-1de9-47d2-bbe5-8954a600065e",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "dhingramanthan9@gmail.com",
+    "phone": "6284117275",
+    "age": 20,
+    "serviceType": "student",
+    "preferredDate": "2026-05-10",
+    "preferredTime": "12:00",
+    "message": "tell me some thind about future",
+    "createdAt": "2026-04-28T18:43:57.934Z",
+    "emailNotifications": {
+      "configured": false,
+      "admin": {
+        "success": false,
+        "reason": "SMTP is not configured"
+      },
+      "user": {
+        "success": false,
+        "reason": "SMTP is not configured"
+      }
+    }
+  },
+  {
+    "id": "c16425de-0cfd-4c12-b2f7-db153f80eb8f",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "6284117275",
+    "age": 19,
+    "serviceType": "student",
+    "preferredDate": "2026-05-10",
+    "preferredTime": "12:00",
+    "message": "testing",
+    "createdAt": "2026-04-28T18:56:21.148Z",
+    "emailNotifications": {
+      "configured": false,
+      "admin": {
+        "success": false,
+        "reason": "SMTP is not configured"
+      },
+      "user": {
+        "success": false,
+        "reason": "SMTP is not configured"
+      }
+    }
+  },
+  {
+    "id": "b75987e2-0819-4c68-bc77-7351c2d57b64",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "6284117275",
+    "age": 20,
+    "serviceType": "student",
+    "preferredDate": "2026-05-10",
+    "preferredTime": "12:00",
+    "message": "testing",
+    "createdAt": "2026-04-28T18:59:39.091Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834dae00a4fsm3440072b3a.5 - gsmtp"
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b97aca8328sm33052595ad.77 - gsmtp"
+      }
+    }
+  },
+  {
+    "id": "a75a4693-6843-4bee-bde6-ef18793d0805",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "dhingramanthan9@gmail.com",
+    "phone": "6284117275",
+    "age": 20,
+    "serviceType": "student",
+    "preferredDate": "2026-05-10",
+    "preferredTime": "12:00",
+    "message": "testing",
+    "createdAt": "2026-04-28T19:00:21.179Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a119a521sm79478a91.2 - gsmtp"
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ea5c95f8sm254403b3a.54 - gsmtp"
+      }
+    }
+  },
+  {
+    "id": "acf26e4c-a832-425b-813b-81f729b1b0c5",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "6284117275",
+    "age": 20,
+    "serviceType": "student",
+    "preferredDate": "2026-05-10",
+    "preferredTime": "12:00",
+    "message": "Testing",
+    "createdAt": "2026-04-28T19:03:42.016Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a0146a6bsm436934a91.5 - gsmtp"
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fc29b40aasm3158754a12.12 - gsmtp"
+      }
+    }
+  },
+  {
+    "id": "8559c519-55c6-4223-b6b3-e71a01d6aafe",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "6284117275",
+    "age": 20,
+    "serviceType": "student",
+    "preferredDate": "2026-05-10",
+    "preferredTime": "12:00",
+    "message": "testing",
+    "createdAt": "2026-04-28T19:05:07.117Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fc299eaf5sm3219263a12.5 - gsmtp"
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834daf30c20sm3617145b3a.31 - gsmtp"
+      }
+    }
+  },
+  {
+    "id": "75c69275-c6c7-4632-a2f2-13e913a96ef3",
+    "type": "contact",
+    "name": "Manthan Dhingra",
+    "email": "dhingramanthan9@gmail.com",
+    "phone": "6284117275",
+    "subject": "For Student Visa Consultant",
+    "message": "Testing",
+    "createdAt": "2026-04-28T19:05:54.169Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98773669csm2556625ad.55 - gsmtp"
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834dae07945sm4190929b3a.9 - gsmtp"
+      }
+    }
+  },
+  {
+    "id": "cbe697f9-9007-4bc3-9a36-e0afed440ce9",
+    "type": "contact",
+    "name": "Manthan Dhingra",
+    "email": "dhingramanthan9@gmail.com",
+    "phone": "6284117275",
+    "subject": "For Student Visa Consultant",
+    "message": "Testing",
+    "createdAt": "2026-04-28T19:05:57.211Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834daf30c20sm3618597b3a.31 - gsmtp"
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a0109adbsm379717a91.1 - gsmtp"
+      }
+    }
+  },
+  {
+    "id": "0b7c5cc3-df0b-4659-b00c-fae0ef9b4740",
+    "type": "contact",
+    "name": "Manthan Dhingra",
+    "email": "dhingramanthan9@gmail.com",
+    "phone": "6284117275",
+    "subject": "For Student Visa Consultant",
+    "message": "Testing",
+    "createdAt": "2026-04-28T19:05:56.990Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a0146a6bsm440940a91.5 - gsmtp"
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fc33d82dfsm3233572a12.25 - gsmtp"
+      }
+    }
+  },
+  {
+    "id": "5c570a74-e1dd-4115-ad09-4fe5aee37a49",
+    "type": "contact",
+    "name": "Test",
+    "email": "test@example.com",
+    "phone": "",
+    "subject": "Hi",
+    "message": "Hello",
+    "createdAt": "2026-04-29T17:43:34.978Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd6506e51sm3133452a12.26 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd6506e51sm3133452a12.26 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a29a732bsm1185453a91.10 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a29a732bsm1185453a91.10 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf81f28sm227363a91.15 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf81f28sm227363a91.15 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "43581142-8904-40d1-b2e5-fa8f4ee483da",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:54:47.821Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd64f219dsm2657805a12.18 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd64f219dsm2657805a12.18 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf26a56sm257759a91.4 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf26a56sm257759a91.4 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895ca65sm28746015ad.61 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895ca65sm28746015ad.61 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "6a6ca4e8-e4e0-4955-8271-d95c6b47fd2a",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:54:48.639Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed810888sm2565870b3a.61 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed810888sm2565870b3a.61 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed2fd07csm2775860b3a.0 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed2fd07csm2775860b3a.0 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf50bc3sm288737a91.8 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf50bc3sm288737a91.8 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "cb17d11c-0fda-426d-af56-96af9f9c2b4c",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:54:46.865Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988772dc0sm29317715ad.15 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988772dc0sm29317715ad.15 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed80f2c3sm2656081b3a.58 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed80f2c3sm2656081b3a.58 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd6506f0csm3449036a12.27 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd6506f0csm3449036a12.27 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "82a3ae5e-6584-4f7a-bf60-b8096ed55be7",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:54:49.204Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364be044f23sm224765a91.17 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364be044f23sm224765a91.17 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98879cb5esm29583935ad.27 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98879cb5esm29583935ad.27 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed5eedccsm2603817b3a.25 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed5eedccsm2603817b3a.25 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "807abe11-13ce-4f46-a636-76bfcb3e80f3",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:54:49.405Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98893f053sm30206115ad.45 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98893f053sm30206115ad.45 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b9887a6cb0sm28910355ad.33 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b9887a6cb0sm28910355ad.33 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895a919sm27775595ad.55 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895a919sm27775595ad.55 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "a9a50de3-f1c1-4f15-af75-83a1cfbb21a7",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:55:00.279Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98879e08bsm27943085ad.30 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98879e08bsm27943085ad.30 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed5efaaasm2828878b3a.27 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed5efaaasm2828878b3a.27 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed80ec94sm2739812b3a.52 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed80ec94sm2739812b3a.52 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "61febd44-3545-427b-8e63-fde3a6795732",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:54:49.012Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bd5d745csm211350a91.4 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bd5d745csm211350a91.4 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895a919sm27776515ad.55 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895a919sm27776515ad.55 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988772bc7sm29764055ad.17 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988772bc7sm29764055ad.17 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "3c2bcbdf-111b-4b22-9d8f-bb19110d9bcc",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:55:01.047Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a1213600sm1266810a91.3 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a1213600sm1266810a91.3 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed810888sm2565950b3a.61 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed810888sm2565950b3a.61 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed5ccb1fsm2731799b3a.17 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed5ccb1fsm2731799b3a.17 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "f251454e-1332-4704-af71-66a4f70208aa",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:55:01.263Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b9887734d6sm31459515ad.1 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b9887734d6sm31459515ad.1 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988772c33sm29323525ad.8 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988772c33sm29323525ad.8 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988971138sm29690345ad.70 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988971138sm29690345ad.70 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "ce9b4861-4021-4d9e-8fc0-176560c51f22",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:55:01.586Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd6067403sm2580169a12.10 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd6067403sm2580169a12.10 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bd5d745csm211376a91.4 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bd5d745csm211376a91.4 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895ca65sm28747025ad.61 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895ca65sm28747025ad.61 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "7fa29439-5757-4a19-bd93-43030358a029",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:55:01.815Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd6506e51sm3154444a12.26 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c7fd6506e51sm3154444a12.26 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf69bc2sm259198a91.10 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf69bc2sm259198a91.10 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf69c02sm243166a91.11 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364bdf69c02sm243166a91.11 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "0d978901-899c-47e7-b7a8-4f13b0b05193",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:55:02.625Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988772e9csm27959435ad.9 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988772e9csm27959435ad.9 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98893f317sm29506505ad.53 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98893f317sm29506505ad.53 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed7eb78esm2839108b3a.44 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed7eb78esm2839108b3a.44 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "f4490429-ee8f-4b0f-92dc-ac45e61eb98c",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "kjhghf",
+    "createdAt": "2026-04-29T17:55:03.281Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988990e4csm28910975ad.83 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b988990e4csm28910975ad.83 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed6debc3sm2607772b3a.39 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-834ed6debc3sm2607772b3a.39 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364be02940dsm232461a91.15 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364be02940dsm232461a91.15 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "6d003d16-4d53-44b1-a664-ca14fbac83f7",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riya.dhingra@geekyants.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "addcvsw",
+    "createdAt": "2026-04-29T17:59:05.183Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98893f3e2sm34753235ad.38 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98893f3e2sm34753235ad.38 - gsmtp",
+        "responseCode": 535
+      },
+      "user": {
+        "success": false,
+        "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a0d05a1bsm1818787a91.0 - gsmtp",
+        "code": "EAUTH",
+        "command": "AUTH PLAIN",
+        "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364a0d05a1bsm1818787a91.0 - gsmtp",
+        "responseCode": 535
+      },
+      "debug": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": false,
+        "verifyError": {
+          "reason": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895d591sm30995475ad.62 - gsmtp",
+          "code": "EAUTH",
+          "command": "AUTH PLAIN",
+          "response": "535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b98895d591sm30995475ad.62 - gsmtp",
+          "responseCode": 535
+        }
+      }
+    }
+  },
+  {
+    "id": "9315ef19-5356-4f4e-a622-b9f14c1be454",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riya.dhingra@geekyants.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "jnbhgfch",
+    "createdAt": "2026-04-29T18:12:24.079Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<0e5d06f8-45df-c32c-2ff0-d9671b08ef18@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<628be54e-8f60-5642-9eec-eb4084bcad34@gmail.com>",
+        "accepted": [
+          "riya.dhingra@geekyants.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "cf023548-b122-4ddf-995f-112ca3c5f0b0",
+    "type": "contact",
+    "name": "manthan",
+    "email": "manthandhingra9@gmail.com",
+    "phone": "9780900384",
+    "subject": "rgser",
+    "message": "fgyhujlk",
+    "createdAt": "2026-04-29T18:13:38.839Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<86092ccd-d457-1869-9f59-00944eae2cef@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<3f958747-2f7f-3d74-1fab-fbb9f72e48a1@gmail.com>",
+        "accepted": [
+          "manthandhingra9@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "49dbe41f-5bd7-4053-91ca-de8566cb538e",
+    "type": "contact",
+    "name": "Riya Dhingra",
+    "email": "riyadhingra248@gmail.com",
+    "phone": "9780900384",
+    "subject": "hghjklo;l",
+    "message": "njhghfthgjkl",
+    "createdAt": "2026-04-29T18:15:05.977Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<66d694bb-4d89-3cd6-10df-88c8ce8ddd12@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<bea7c6ce-ccbb-cea5-2a97-945448db1537@gmail.com>",
+        "accepted": [
+          "riyadhingra248@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "f4109bb5-1b88-4db8-b1b7-575f0d04f5d7",
+    "type": "contact",
+    "name": "manthan",
+    "email": "dhingramanthan78@gmail.com",
+    "phone": "9780900384",
+    "subject": "khjgf",
+    "message": "ljkhjgyfghjkl",
+    "createdAt": "2026-04-29T18:16:02.484Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<9e4c1136-60d2-d657-e781-05eff0d290cc@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<aeb8161d-abcf-2d3a-79d9-1b2c8aefc7a3@gmail.com>",
+        "accepted": [
+          "dhingramanthan78@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "46010865-1a60-421f-8ff0-13d51f99f555",
+    "type": "visaApplication",
+    "country": "Australia – The Land of Opportunities",
+    "applicantName": "Riya Dhingra",
+    "applicantEmail": "dhingras327@gmail.com",
+    "applicantPhone": "09875432342",
+    "visaType": "work",
+    "message": "fdwfge",
+    "createdAt": "2026-04-29T18:17:35.736Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<6622746e-559c-8375-dbfc-84bfce01d40e@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<c8db973d-d366-8ce4-693f-19ef960585bd@gmail.com>",
+        "accepted": [
+          "dhingras327@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "c092cf21-d32e-4412-94af-bf65593b59a9",
+    "type": "visaApplication",
+    "country": "United States of America – The Land of Limitless Opportunities",
+    "applicantName": "Sapna",
+    "applicantEmail": "dhingras237@gmail.com",
+    "applicantPhone": "09875432342",
+    "visaType": "work",
+    "message": "sdqwdef",
+    "createdAt": "2026-04-29T18:19:32.267Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<d74956c7-fb17-bb22-c3b5-ec97bd8a28d0@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<7a34e2ca-7824-9f7e-b68b-fd124452059a@gmail.com>",
+        "accepted": [
+          "dhingras237@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "07fcdb53-8581-4896-b511-5910442abb76",
+    "type": "visaApplication",
+    "country": "United States of America – The Land of Limitless Opportunities",
+    "applicantName": "sapna",
+    "applicantEmail": "dhingras237@gmail.com",
+    "applicantPhone": "09875432342",
+    "visaType": "business",
+    "message": "weqedfr",
+    "createdAt": "2026-04-29T18:22:18.711Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<c62d7b5b-191e-a90d-6950-4223319d67e1@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<2be2aa4d-3eb6-47b4-d5bd-21d3be5647df@gmail.com>",
+        "accepted": [
+          "dhingras237@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "31b1392c-000f-4626-b672-0d3ea689e9d0",
+    "type": "visaApplication",
+    "country": "United States of America – The Land of Limitless Opportunities",
+    "applicantName": "sapna",
+    "applicantEmail": "dhingras327@gmail.com",
+    "applicantPhone": "09875432342",
+    "visaType": "student",
+    "message": "ewqedfr",
+    "createdAt": "2026-04-29T18:23:33.102Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<b77c957c-a5f4-1f3b-a2d4-82898e529907@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<d5479b87-558f-2989-9f23-18d35d603bc3@gmail.com>",
+        "accepted": [
+          "dhingras327@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "e9c38852-bc1c-4205-9fd6-fe44384a5815",
+    "type": "visaApplication",
+    "country": "Canada – A Land of Opportunities and Quality Living",
+    "applicantName": "Manthan Dhingra",
+    "applicantEmail": "dhingramanthan78@gmail.com",
+    "applicantPhone": "9878644144",
+    "visaType": "student",
+    "message": "Testing the site finally",
+    "createdAt": "2026-04-29T19:34:19.634Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<059168a5-a18a-0dfe-6526-9e73c1c382a5@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<5c311962-63a8-16cc-8cfd-4faceb0b4ff6@gmail.com>",
+        "accepted": [
+          "dhingramanthan78@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "0dad20e4-e8f4-4805-a5b8-85355e4d7c14",
+    "type": "visaApplication",
+    "country": "Brazil – A Land of Diversity and Growth",
+    "applicantName": "Manthan Dhingra",
+    "applicantEmail": "dhingramanthan78@gmail.com",
+    "applicantPhone": "6284117275",
+    "visaType": "student",
+    "message": "Testing the project",
+    "createdAt": "2026-04-29T19:42:50.250Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<7760f486-67eb-79a9-e032-5bc416b13b14@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<8db4c937-11c1-b651-ae66-dfe15ec103a8@gmail.com>",
+        "accepted": [
+          "dhingramanthan78@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "45e24c0f-c4a2-48c1-95fd-92b8438d78ef",
+    "type": "booking",
+    "fullName": "Manthan Dhingra",
+    "email": "dhingramanthan78@gmail.com",
+    "phone": "6284117275",
+    "age": 20,
+    "serviceType": "student",
+    "preferredDate": "2026-05-10",
+    "preferredTime": "12:00",
+    "message": "Testing",
+    "createdAt": "2026-04-29T19:44:44.134Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<7d3ac5cd-c054-f4b0-8902-10d82c8ef5de@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<1b11bb38-81c6-538f-c3a0-58d39154c874@gmail.com>",
+        "accepted": [
+          "dhingramanthan78@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "d7c74ad6-333d-4927-9a51-a060c1016919",
+    "type": "visaApplication",
+    "country": "Australia – The Land of Opportunities",
+    "applicantName": "Jatin Saini",
+    "applicantEmail": "jatinsaini2805@gmail.com",
+    "applicantPhone": "8847537188",
+    "visaType": "student",
+    "message": "Testing the websie",
+    "createdAt": "2026-04-30T04:51:33.876Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<731ff5be-e113-01a0-50e9-6493e97c3cf7@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<bec1f383-8779-1f8e-aa7a-59687801a9fa@gmail.com>",
+        "accepted": [
+          "jatinsaini2805@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  },
+  {
+    "id": "4337c129-6016-43b0-870a-20abb3431e7f",
+    "type": "visaApplication",
+    "country": "United States of America – The Land of Limitless Opportunities",
+    "applicantName": "Jatin",
+    "applicantEmail": "vohrajatin09@gmail.com",
+    "applicantPhone": "8847537188",
+    "visaType": "tourist",
+    "message": "Just Make my trip more Exicting",
+    "createdAt": "2026-05-20T05:05:54.067Z",
+    "emailNotifications": {
+      "configured": true,
+      "admin": {
+        "success": true,
+        "messageId": "<f0200b0e-2193-fc58-7242-726f499751f2@gmail.com>",
+        "accepted": [
+          "dhingrmanthan78@gmail.com"
+        ]
+      },
+      "user": {
+        "success": true,
+        "messageId": "<5b6dcd76-115b-a4e3-53b9-bd46adeff1ef@gmail.com>",
+        "accepted": [
+          "vohrajatin09@gmail.com"
+        ]
+      },
+      "debug": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "secure": false,
+        "userPresent": true,
+        "passPresent": true,
+        "connectionVerified": true
+      }
+    }
+  }
+]

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%= title %></title>
+  </head>
+  <body style="font-family: Arial, sans-serif; margin: 24px;">
+    <h1><%= title %></h1>
+    <p>Current time: <%= now %></p>
+    <ul>
+      <% items.forEach(function(item) { %>
+        <li><%= item %></li>
+      <% }) %>
+    </ul>
+  </body>
+</html>
+
